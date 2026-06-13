@@ -1,0 +1,43 @@
+# ----------------------------------------------------------------------
+# Gradle & Build Output
+# ----------------------------------------------------------------------
+.gradle/
+build/
+out/
+/lib/build/
+
+# Ignore compiled files (just in case they slip out of the build folder)
+*.class
+*.jar
+*.war
+*.ear
+
+# ----------------------------------------------------------------------
+# IDE Specific Files
+# ----------------------------------------------------------------------
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Visual Studio Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# ----------------------------------------------------------------------
+# OS Specific Files
+# ----------------------------------------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS (In case someone on a Mac clones your repo)
+.DS_Store
+.AppleDouble
+.LSOverride
